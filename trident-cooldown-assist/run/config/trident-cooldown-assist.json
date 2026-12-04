@@ -1,0 +1,12 @@
+{
+  "showStatus": true,
+  "autoEnableOnStart": false,
+  "debug": false,
+  "releaseMarginTicks": 0,
+  "mode": "PERFECT",
+  "delayEnabled": true,
+  "repeatDelay": 0.0,
+  "repeatDelayUnit": "ticks",
+  "durabilityProtection": true,
+  "minDurability": 25
+}

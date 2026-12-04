@@ -1,0 +1,19 @@
+[19:09:41] [Render thread/INFO] (tridentassist-uitest) [uitest] screen opened: dev.tridentassist.TridentAssistConfigScreen@2314d9ff
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS mode spam
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS delay disabled in spam
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS mode perfect
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS delay available in perfect
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS delay off
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS delay field disabled
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS delay on
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS delay field enabled
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS protection off
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS durability field disabled
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS protection on
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS durability field enabled
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS zero keeps toggle while editing
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS assist on
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] PASS assist off
+[19:09:43] [Render thread/INFO] (tridentassist-uitest) [uitest] interactions ok: delay=2.5 field=2.5 unit=seconds mode=PERFECT protection=true min=30
+[19:09:45] [Render thread/INFO] (tridentassist-uitest) [uitest] after close: delay=2.5 unit=seconds mode=PERFECT protection=true min=30
+[19:09:45] [Render thread/INFO] (tridentassist-uitest) [uitest] done

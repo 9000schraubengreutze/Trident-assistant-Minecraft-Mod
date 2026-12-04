@@ -1,0 +1,161 @@
+[15:58:24] [Render thread/INFO] (tridentassist-selftest) [selftest] armed; world=Testwelt
+[15:58:33] [Render thread/INFO] (tridentassist-selftest) [selftest] opening world Testwelt
+[15:58:37] [Render thread/INFO] (tridentassist-selftest) [selftest] world loaded at harness tick 101 player=Player596 pos=(0,50, 101,00, 0,50)
+[15:58:37] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=LevelLoadingScreen paused=false phase=wait_world
+[15:58:37] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[15:58:37] [Render thread/INFO] (tridentassist-selftest) [selftest] player available, starting dry scenario
+[15:58:37] [Render thread/INFO] (tridentassist-selftest) [selftest] SETUP dry: platform, clear weather, riptide trident
+[15:58:38] [Render thread/INFO] (tridentassist-selftest) [selftest] dry environment ready=true inWaterOrRain=false pos=(400,50, 101,00, 0,50) state=disabled | t=122 | charge=0 | serverUsing=false | next=101
+[15:58:38] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[15:58:38] [Render thread/INFO] (tridentassist-selftest) [selftest] DRY RUN: assist ON for 60 ticks; no use may be sent
+[15:58:38] [Render thread/INFO] (trident-cooldown-assist) [debug] not in water or rain
+[15:58:39] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=setup_dry
+[15:58:41] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=setup_dry
+[15:58:41] [Render thread/INFO] (tridentassist-selftest) [selftest] DRY RESULT: useAttempts=0 expected=0 -> PASS state=not in water or rain | t=182 | charge=0 | serverUsing=false | next=101
+[15:58:41] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[15:58:41] [Render thread/INFO] (tridentassist-selftest) [selftest] SETUP water: 3x3 water shaft at (0,100,0)
+[15:58:41] [Render thread/INFO] (tridentassist-selftest) [selftest] water environment ready=false inWaterOrRain=false pos=(0,50, 101,00, 0,50) state=disabled | t=195 | charge=0 | serverUsing=false | next=101
+[15:58:42] [Render thread/INFO] (tridentassist-selftest) [selftest] water environment ready=true inWaterOrRain=true pos=(0,50, 101,00, 0,50) state=disabled | t=207 | charge=0 | serverUsing=false | next=101
+[15:58:42] [Render thread/INFO] (tridentassist-selftest) [selftest] WATER RUN: 3 isolated cycles
+[15:58:42] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[15:58:42] [Render thread/INFO] (tridentassist-selftest) [selftest] water cycle 1/3: assist ON at harness tick 216 (state=enabled | t=216 | charge=0 | serverUsing=false | next=101)
+[15:58:42] [Render thread/INFO] (trident-cooldown-assist) [debug] use #1 sent at tick 217 (main hand)
+[15:58:42] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[15:58:43] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=run_water
+[15:58:43] [Render thread/INFO] (trident-cooldown-assist) [debug] release #1 at client tick 228 after 10 confirmed charge ticks (server-confirmed charge complete)
+[15:58:43] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[15:58:43] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[15:58:43] [Render thread/INFO] (tridentassist-selftest) [selftest] water RELEASE #1 at harness tick 228: controllerTick=228 chargeTicks=10 reason=server-confirmed charge complete attempts=1
+[15:58:43] [Render thread/INFO] (tridentassist-selftest) [selftest] water ACCEPTED: server spin flag after 3 ticks (release #1), state=disabled | t=231 | charge=0 | serverUsing=false | next=228
+[15:58:45] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=run_water
+[15:58:45] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[15:58:45] [Render thread/INFO] (tridentassist-selftest) [selftest] water cycle 2/3: assist ON at harness tick 270 (state=enabled | t=270 | charge=0 | serverUsing=false | next=228)
+[15:58:45] [Render thread/INFO] (trident-cooldown-assist) [debug] use #2 sent at tick 271 (main hand)
+[15:58:45] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[15:58:46] [Render thread/INFO] (trident-cooldown-assist) [debug] release #2 at client tick 282 after 10 confirmed charge ticks (server-confirmed charge complete)
+[15:58:46] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[15:58:46] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[15:58:46] [Render thread/INFO] (tridentassist-selftest) [selftest] water RELEASE #2 at harness tick 282: controllerTick=282 chargeTicks=10 reason=server-confirmed charge complete attempts=2
+[15:58:46] [Render thread/INFO] (tridentassist-selftest) [selftest] water ACCEPTED: server spin flag after 2 ticks (release #2), state=disabled | t=284 | charge=0 | serverUsing=false | next=282
+[15:58:47] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=run_water
+[15:58:47] [Render thread/INFO] (tridentassist-selftest) [selftest] closing pause screen PauseScreen
+[15:58:48] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[15:58:48] [Render thread/INFO] (tridentassist-selftest) [selftest] water cycle 3/3: assist ON at harness tick 323 (state=enabled | t=323 | charge=0 | serverUsing=false | next=282)
+[15:58:48] [Render thread/INFO] (trident-cooldown-assist) [debug] use #3 sent at tick 324 (main hand)
+[15:58:48] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[15:58:48] [Render thread/INFO] (trident-cooldown-assist) [debug] release #3 at client tick 335 after 10 confirmed charge ticks (server-confirmed charge complete)
+[15:58:48] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[15:58:48] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[15:58:48] [Render thread/INFO] (tridentassist-selftest) [selftest] water RELEASE #3 at harness tick 335: controllerTick=335 chargeTicks=10 reason=server-confirmed charge complete attempts=3
+[15:58:48] [Render thread/INFO] (tridentassist-selftest) [selftest] water ACCEPTED: server spin flag after 2 ticks (release #3), state=disabled | t=337 | charge=0 | serverUsing=false | next=335
+[15:58:49] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=run_water
+[15:58:49] [Render thread/INFO] (tridentassist-selftest) [selftest] closing pause screen PauseScreen
+[15:58:50] [Render thread/INFO] (tridentassist-selftest) [selftest] water RUN COMPLETE: releases=3 attempts=3
+[15:58:50] [Render thread/INFO] (tridentassist-selftest) [selftest] SETUP rain: platform, forced rain, riptide trident
+[15:58:51] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=setup_rain
+[15:58:51] [Render thread/INFO] (tridentassist-selftest) [selftest] rain environment ready=false inWaterOrRain=false pos=(400,50, 101,00, 0,50) state=disabled | t=388 | charge=0 | serverUsing=false | next=335
+[15:58:51] [Render thread/INFO] (tridentassist-selftest) [selftest] closing pause screen PauseScreen
+[15:58:52] [Render thread/INFO] (tridentassist-selftest) [selftest] rain environment ready=true inWaterOrRain=true pos=(400,50, 101,00, 0,50) state=disabled | t=408 | charge=0 | serverUsing=false | next=335
+[15:58:52] [Render thread/INFO] (tridentassist-selftest) [selftest] RAIN RUN: 3 isolated cycles
+[15:58:52] [Render thread/INFO] (tridentassist-selftest) [selftest] closing pause screen PauseScreen
+[15:58:52] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[15:58:52] [Render thread/INFO] (tridentassist-selftest) [selftest] rain cycle 1/3: assist ON at harness tick 417 (state=enabled | t=417 | charge=0 | serverUsing=false | next=335)
+[15:58:52] [Render thread/INFO] (trident-cooldown-assist) [debug] use #4 sent at tick 418 (main hand)
+[15:58:52] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[15:58:53] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=run_rain
+[15:58:53] [Render thread/INFO] (trident-cooldown-assist) [debug] release #4 at client tick 429 after 10 confirmed charge ticks (server-confirmed charge complete)
+[15:58:53] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[15:58:53] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[15:58:53] [Render thread/INFO] (tridentassist-selftest) [selftest] rain RELEASE #4 at harness tick 429: controllerTick=429 chargeTicks=10 reason=server-confirmed charge complete attempts=4
+[15:58:53] [Render thread/INFO] (tridentassist-selftest) [selftest] rain ACCEPTED: server spin flag after 1 ticks (release #4), state=disabled | t=430 | charge=0 | serverUsing=false | next=429
+[15:58:54] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=run_rain
+[15:58:55] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[15:58:55] [Render thread/INFO] (tridentassist-selftest) [selftest] rain cycle 2/3: assist ON at harness tick 469 (state=enabled | t=469 | charge=0 | serverUsing=false | next=429)
+[15:58:55] [Render thread/INFO] (trident-cooldown-assist) [debug] use #5 sent at tick 470 (main hand)
+[15:58:55] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[15:58:55] [Render thread/INFO] (trident-cooldown-assist) [debug] release #5 at client tick 480 after 10 confirmed charge ticks (server-confirmed charge complete)
+[15:58:55] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[15:58:55] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[15:58:55] [Render thread/INFO] (tridentassist-selftest) [selftest] rain RELEASE #5 at harness tick 480: controllerTick=480 chargeTicks=10 reason=server-confirmed charge complete attempts=5
+[15:58:55] [Render thread/INFO] (tridentassist-selftest) [selftest] rain ACCEPTED: server spin flag after 1 ticks (release #5), state=disabled | t=481 | charge=0 | serverUsing=false | next=480
+[15:58:56] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=run_rain
+[15:58:57] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[15:58:57] [Render thread/INFO] (tridentassist-selftest) [selftest] rain cycle 3/3: assist ON at harness tick 520 (state=enabled | t=520 | charge=0 | serverUsing=false | next=480)
+[15:58:57] [Render thread/INFO] (trident-cooldown-assist) [debug] use #6 sent at tick 521 (main hand)
+[15:58:57] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[15:58:58] [Render thread/INFO] (trident-cooldown-assist) [debug] release #6 at client tick 531 after 10 confirmed charge ticks (server-confirmed charge complete)
+[15:58:58] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[15:58:58] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[15:58:58] [Render thread/INFO] (tridentassist-selftest) [selftest] rain RELEASE #6 at harness tick 531: controllerTick=531 chargeTicks=10 reason=server-confirmed charge complete attempts=6
+[15:58:58] [Render thread/INFO] (tridentassist-selftest) [selftest] rain ACCEPTED: server spin flag after 1 ticks (release #6), state=disabled | t=532 | charge=0 | serverUsing=false | next=531
+[15:58:58] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=run_rain
+[15:59:00] [Render thread/INFO] (tridentassist-selftest) [selftest] rain RUN COMPLETE: releases=6 attempts=6
+[15:59:00] [Render thread/INFO] (tridentassist-selftest) [selftest] SETUP reject: water shaft, then remove server water without client update
+[15:59:00] [Render thread/INFO] (tridentassist-selftest) [selftest] REJECT RUN: cycle 0 = rejected release, cycle 1 = recovery
+[15:59:01] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=run_reject
+[15:59:01] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[15:59:01] [Render thread/INFO] (tridentassist-selftest) [selftest] reject cycle 1/2: assist ON (state=enabled | t=584 | charge=0 | serverUsing=false | next=531)
+[15:59:01] [Render thread/INFO] (trident-cooldown-assist) [debug] use #7 sent at tick 585 (main hand)
+[15:59:01] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[15:59:01] [Render thread/INFO] (tridentassist-selftest) [selftest] reject cycle 1: removing server water at charge tick 7 without client update
+[15:59:01] [Render thread/INFO] (trident-cooldown-assist) [debug] release #7 at client tick 595 after 10 confirmed charge ticks (server-confirmed charge complete)
+[15:59:01] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[15:59:01] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[15:59:01] [Render thread/INFO] (tridentassist-selftest) [selftest] reject RELEASE #7 at harness tick 595: chargeTicks=10 reason=server-confirmed charge complete
+[15:59:02] [Render thread/ERROR] (tridentassist-selftest) [selftest] reject cycle 1: REJECTED by server (no spin within 7 ticks, chargeTicks=10, attempts=7)
+[15:59:03] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=run_reject
+[15:59:03] [Render thread/INFO] (tridentassist-selftest) [selftest] reject cycle 1 verdict=REJECTED (expected); restoring water and testing recovery
+[15:59:03] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[15:59:03] [Render thread/INFO] (tridentassist-selftest) [selftest] reject cycle 2/2: assist ON (state=enabled | t=636 | charge=0 | serverUsing=false | next=595)
+[15:59:03] [Render thread/INFO] (trident-cooldown-assist) [debug] use #8 sent at tick 637 (main hand)
+[15:59:03] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[15:59:04] [Render thread/INFO] (trident-cooldown-assist) [debug] release #8 at client tick 647 after 10 confirmed charge ticks (server-confirmed charge complete)
+[15:59:04] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[15:59:04] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[15:59:04] [Render thread/INFO] (tridentassist-selftest) [selftest] reject RELEASE #8 at harness tick 647: chargeTicks=10 reason=server-confirmed charge complete
+[15:59:04] [Render thread/INFO] (tridentassist-selftest) [selftest] reject cycle 2: ACCEPTED (spin +1 ticks)
+[15:59:04] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=run_reject
+[15:59:05] [Render thread/INFO] (tridentassist-selftest) [selftest] RECOVERY verdict=ACCEPTED (expected ACCEPTED)
+[15:59:05] [Render thread/INFO] (tridentassist-selftest) [selftest] SELFTEST COMPLETE: useAttempts=8 releases=8
+[15:59:06] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:08] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:10] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:12] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:14] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:16] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:18] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:20] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:22] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:24] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:26] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:28] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:30] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:32] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:34] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:37] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:38] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:40] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:42] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:44] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:46] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:48] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:50] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:52] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:55] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:56] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[15:59:59] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:01] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:03] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:05] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:07] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:09] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:11] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:13] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:15] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:16] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:18] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:20] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:22] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:25] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:27] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done
+[16:00:29] [Render thread/INFO] (tridentassist-selftest) [selftest] screen=none paused=false phase=done

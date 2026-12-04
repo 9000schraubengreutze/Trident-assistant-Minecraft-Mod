@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "dev.tridentassist.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"MinecraftMixin",
+		"LocalPlayerMixin",
+		"LivingEntityAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

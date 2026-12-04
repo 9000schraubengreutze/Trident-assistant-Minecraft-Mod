@@ -1,0 +1,9 @@
+{
+  "showStatus": true,
+  "autoEnableOnStart": false,
+  "debug": false,
+  "releaseMarginTicks": 0,
+  "repeatDelay": 0.0,
+  "repeatDelayUnit": "ticks",
+  "minDurability": 25
+}

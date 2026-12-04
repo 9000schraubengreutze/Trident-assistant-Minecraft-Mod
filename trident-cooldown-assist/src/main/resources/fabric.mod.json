@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "tridentassist",
+	"version": "${version}",
+	"name": "Trident Cooldown Assist",
+	"description": "Clientseitiger Assistent, der einen Dreizack mit Sog im Wasser oder Regen automatisch zum frühestmöglichen gültigen Tick erneut einsetzt.",
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.tridentassist.TridentAssistClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "tridentassist.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

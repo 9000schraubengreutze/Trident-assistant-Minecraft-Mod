@@ -1,0 +1,122 @@
+[20:19:09] [Render thread/INFO] (tridentassist-selftest) [selftest] title screen reached at harness tick 80; creating flat test world
+[20:19:14] [Render thread/INFO] (trident-cooldown-assist) [debug] context changed
+[20:19:16] [Render thread/INFO] (tridentassist-selftest) [selftest] world loaded at harness tick 177 player=Player938 pos=(0.5, -60.0, 9.5)
+[20:19:16] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[20:19:16] [Render thread/INFO] (tridentassist-selftest) [selftest] SETUP perfect0: building closed water shaft and giving trident
+[20:19:17] [Server thread/INFO] (tridentassist-selftest) [selftest] setup task applied: pos=(0.5, 101.0, 0.5) remainingDurability=250 water=false
+[20:19:18] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[20:19:18] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect0 START at harness tick 207: mode=PERFECT delay=0t protection=false minDurability=0 durability=250 inWaterOrRain=true
+[20:19:18] [Render thread/INFO] (trident-cooldown-assist) [debug] use #1 sent at tick 208 (main hand)
+[20:19:18] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[20:19:18] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect0 USE #1 observed at harness tick 208: scenarioUses=1 state=use sent (main hand) | t=208 | charge=0 | serverUsing=false | mode=PERFECT | delay=0t | next=118
+[20:19:19] [Render thread/INFO] (trident-cooldown-assist) [debug] release #1 at client tick 218 after 10 confirmed charge ticks (server-confirmed charge complete)
+[20:19:19] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[20:19:19] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect0 RELEASE #1 at harness tick 218: sincePrevious=-1 sinceUse=10 charge=10 reason=server-confirmed charge complete scenarioUses=1 state=release after 10 confirmed ticks (server-confirmed charge complete) | t=218 | charge=0 | serverUsing=true | mode=PERFECT | delay=0t | next=218
+[20:19:19] [Render thread/INFO] (trident-cooldown-assist) [debug] waiting for spin cooldown
+[20:19:19] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect0 SPIN START at harness tick 220 (controllerTick state: waiting for spin cooldown | t=220 | charge=0 | serverUsing=false | mode=PERFECT | delay=0t | next=218)
+[20:19:20] [Render thread/INFO] (trident-cooldown-assist) [debug] spin cooldown finished
+[20:19:20] [Render thread/INFO] (trident-cooldown-assist) [debug] use #2 sent at tick 239 (main hand)
+[20:19:20] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[20:19:20] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect0 USE #2 observed at harness tick 239: scenarioUses=2 state=use sent (main hand) | t=239 | charge=0 | serverUsing=false | mode=PERFECT | delay=0t | next=218
+[20:19:20] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect0 SPIN END at harness tick 239 after 19 ticks
+[20:19:20] [Render thread/INFO] (trident-cooldown-assist) [debug] release #2 at client tick 249 after 10 confirmed charge ticks (server-confirmed charge complete)
+[20:19:20] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[20:19:20] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect0 RELEASE #2 at harness tick 249: sincePrevious=31 sinceUse=10 charge=10 reason=server-confirmed charge complete scenarioUses=2 state=release after 10 confirmed ticks (server-confirmed charge complete) | t=249 | charge=0 | serverUsing=true | mode=PERFECT | delay=0t | next=249
+[20:19:20] [Render thread/INFO] (trident-cooldown-assist) [debug] waiting for spin cooldown
+[20:19:20] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect0 SPIN START at harness tick 250 (controllerTick state: waiting for spin cooldown | t=250 | charge=0 | serverUsing=false | mode=PERFECT | delay=0t | next=249)
+[20:19:21] [Render thread/INFO] (trident-cooldown-assist) [debug] spin cooldown finished
+[20:19:21] [Render thread/INFO] (trident-cooldown-assist) [debug] use #3 sent at tick 270 (main hand)
+[20:19:21] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[20:19:21] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect0 USE #3 observed at harness tick 270: scenarioUses=3 state=use sent (main hand) | t=270 | charge=0 | serverUsing=false | mode=PERFECT | delay=0t | next=249
+[20:19:21] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect0 SPIN END at harness tick 270 after 20 ticks
+[20:19:22] [Render thread/INFO] (trident-cooldown-assist) [debug] release #3 at client tick 280 after 10 confirmed charge ticks (server-confirmed charge complete)
+[20:19:22] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[20:19:22] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect0 RELEASE #3 at harness tick 280: sincePrevious=31 sinceUse=10 charge=10 reason=server-confirmed charge complete scenarioUses=3 state=release after 10 confirmed ticks (server-confirmed charge complete) | t=280 | charge=0 | serverUsing=true | mode=PERFECT | delay=0t | next=280
+[20:19:22] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[20:19:22] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect0 END verdict=DONE releases=3 uses=3 gaps=2 avgGap=31.0 chargePass=true usePass=true state=disabled | t=280 | charge=0 | serverUsing=true | mode=PERFECT | delay=0t | next=280
+[20:19:22] [Render thread/INFO] (tridentassist-selftest) [selftest] RESULT perfect0=PASS
+[20:19:24] [Render thread/INFO] (tridentassist-selftest) [selftest] SETUP perfect40: building closed water shaft and giving trident
+[20:19:24] [Server thread/INFO] (tridentassist-selftest) [selftest] setup task applied: pos=(0.5, 101.0, 0.5) remainingDurability=250 water=true
+[20:19:25] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[20:19:25] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect40 START at harness tick 350: mode=PERFECT delay=40t protection=false minDurability=0 durability=250 inWaterOrRain=true
+[20:19:25] [Render thread/INFO] (trident-cooldown-assist) [debug] use #4 sent at tick 351 (main hand)
+[20:19:25] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[20:19:25] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect40 USE #4 observed at harness tick 351: scenarioUses=1 state=use sent (main hand) | t=351 | charge=0 | serverUsing=false | mode=PERFECT | delay=40t | next=280
+[20:19:26] [Render thread/INFO] (trident-cooldown-assist) [debug] release #4 at client tick 361 after 10 confirmed charge ticks (server-confirmed charge complete)
+[20:19:26] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[20:19:26] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect40 RELEASE #1 at harness tick 361: sincePrevious=-1 sinceUse=10 charge=10 reason=server-confirmed charge complete scenarioUses=1 state=release after 10 confirmed ticks (server-confirmed charge complete) | t=361 | charge=0 | serverUsing=true | mode=PERFECT | delay=40t | next=401
+[20:19:26] [Render thread/INFO] (trident-cooldown-assist) [debug] waiting for spin cooldown
+[20:19:26] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect40 SPIN START at harness tick 362 (controllerTick state: waiting for spin cooldown | t=362 | charge=0 | serverUsing=false | mode=PERFECT | delay=40t | next=401)
+[20:19:27] [Render thread/INFO] (trident-cooldown-assist) [debug] spin cooldown finished
+[20:19:27] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect40 SPIN END at harness tick 382 after 20 ticks
+[20:19:28] [Render thread/INFO] (trident-cooldown-assist) [debug] use #5 sent at tick 401 (main hand)
+[20:19:28] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[20:19:28] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect40 USE #5 observed at harness tick 401: scenarioUses=2 state=use sent (main hand) | t=401 | charge=0 | serverUsing=false | mode=PERFECT | delay=40t | next=401
+[20:19:28] [Render thread/INFO] (trident-cooldown-assist) [debug] release #5 at client tick 411 after 10 confirmed charge ticks (server-confirmed charge complete)
+[20:19:28] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[20:19:28] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect40 RELEASE #2 at harness tick 411: sincePrevious=50 sinceUse=10 charge=10 reason=server-confirmed charge complete scenarioUses=2 state=release after 10 confirmed ticks (server-confirmed charge complete) | t=411 | charge=0 | serverUsing=true | mode=PERFECT | delay=40t | next=451
+[20:19:28] [Render thread/INFO] (trident-cooldown-assist) [debug] waiting for spin cooldown
+[20:19:28] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect40 SPIN START at harness tick 412 (controllerTick state: waiting for spin cooldown | t=412 | charge=0 | serverUsing=false | mode=PERFECT | delay=40t | next=451)
+[20:19:29] [Render thread/INFO] (trident-cooldown-assist) [debug] spin cooldown finished
+[20:19:29] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect40 SPIN END at harness tick 432 after 20 ticks
+[20:19:30] [Render thread/INFO] (trident-cooldown-assist) [debug] use #6 sent at tick 451 (main hand)
+[20:19:30] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[20:19:30] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect40 USE #6 observed at harness tick 451: scenarioUses=3 state=use sent (main hand) | t=451 | charge=0 | serverUsing=false | mode=PERFECT | delay=40t | next=451
+[20:19:31] [Render thread/INFO] (trident-cooldown-assist) [debug] release #6 at client tick 461 after 10 confirmed charge ticks (server-confirmed charge complete)
+[20:19:31] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[20:19:31] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect40 RELEASE #3 at harness tick 461: sincePrevious=50 sinceUse=10 charge=10 reason=server-confirmed charge complete scenarioUses=3 state=release after 10 confirmed ticks (server-confirmed charge complete) | t=461 | charge=0 | serverUsing=true | mode=PERFECT | delay=40t | next=501
+[20:19:31] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[20:19:31] [Render thread/INFO] (tridentassist-selftest) [selftest] perfect40 END verdict=DONE releases=3 uses=3 gaps=2 avgGap=50.0 chargePass=true usePass=true state=disabled | t=461 | charge=0 | serverUsing=true | mode=PERFECT | delay=40t | next=501
+[20:19:31] [Render thread/INFO] (tridentassist-selftest) [selftest] RESULT perfect40=PASS
+[20:19:33] [Render thread/INFO] (tridentassist-selftest) [selftest] SETUP spam: building closed water shaft and giving trident
+[20:19:33] [Server thread/INFO] (tridentassist-selftest) [selftest] setup task applied: pos=(0.5, 101.0, 0.5) remainingDurability=250 water=true
+[20:19:34] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[20:19:34] [Render thread/INFO] (tridentassist-selftest) [selftest] spam START at harness tick 531: mode=SPAM delay=0t protection=false minDurability=0 durability=250 inWaterOrRain=true
+[20:19:34] [Render thread/INFO] (trident-cooldown-assist) [debug] use #7 sent at tick 532 (main hand)
+[20:19:34] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[20:19:34] [Render thread/INFO] (tridentassist-selftest) [selftest] spam USE #7 observed at harness tick 532: scenarioUses=1 state=use sent (main hand) | t=532 | charge=0 | serverUsing=false | mode=SPAM | delay=0t | next=501
+[20:19:35] [Render thread/INFO] (trident-cooldown-assist) [debug] release #7 at client tick 542 after 10 confirmed charge ticks (server-confirmed charge complete)
+[20:19:35] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[20:19:35] [Render thread/INFO] (tridentassist-selftest) [selftest] spam RELEASE #1 at harness tick 542: sincePrevious=-1 sinceUse=10 charge=10 reason=server-confirmed charge complete scenarioUses=1 state=release after 10 confirmed ticks (server-confirmed charge complete) | t=542 | charge=0 | serverUsing=true | mode=SPAM | delay=0t | next=542
+[20:19:35] [Render thread/INFO] (trident-cooldown-assist) [debug] use #8 sent at tick 543 (main hand)
+[20:19:35] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[20:19:35] [Render thread/INFO] (tridentassist-selftest) [selftest] spam USE #8 observed at harness tick 543: scenarioUses=2 state=use sent (main hand) | t=543 | charge=0 | serverUsing=false | mode=SPAM | delay=0t | next=542
+[20:19:35] [Render thread/INFO] (tridentassist-selftest) [selftest] spam SPIN START at harness tick 543 (controllerTick state: use sent (main hand) | t=543 | charge=0 | serverUsing=false | mode=SPAM | delay=0t | next=542)
+[20:19:35] [Render thread/INFO] (trident-cooldown-assist) [debug] release #8 at client tick 553 after 10 confirmed charge ticks (server-confirmed charge complete)
+[20:19:35] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[20:19:35] [Render thread/INFO] (tridentassist-selftest) [selftest] spam RELEASE #2 at harness tick 553: sincePrevious=11 sinceUse=10 charge=10 reason=server-confirmed charge complete scenarioUses=2 state=release after 10 confirmed ticks (server-confirmed charge complete) | t=553 | charge=0 | serverUsing=true | mode=SPAM | delay=0t | next=553
+[20:19:35] [Render thread/INFO] (trident-cooldown-assist) [debug] use #9 sent at tick 554 (main hand)
+[20:19:35] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[20:19:35] [Render thread/INFO] (tridentassist-selftest) [selftest] spam USE #9 observed at harness tick 554: scenarioUses=3 state=use sent (main hand) | t=554 | charge=0 | serverUsing=false | mode=SPAM | delay=0t | next=553
+[20:19:36] [Render thread/INFO] (trident-cooldown-assist) [debug] release #9 at client tick 564 after 10 confirmed charge ticks (server-confirmed charge complete)
+[20:19:36] [Render thread/INFO] (trident-cooldown-assist) [debug] release after 10 confirmed ticks (server-confirmed charge complete)
+[20:19:36] [Render thread/INFO] (tridentassist-selftest) [selftest] spam RELEASE #3 at harness tick 564: sincePrevious=11 sinceUse=10 charge=10 reason=server-confirmed charge complete scenarioUses=3 state=release after 10 confirmed ticks (server-confirmed charge complete) | t=564 | charge=0 | serverUsing=true | mode=SPAM | delay=0t | next=564
+[20:19:36] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[20:19:36] [Render thread/INFO] (tridentassist-selftest) [selftest] spam END verdict=DONE releases=3 uses=3 gaps=2 avgGap=11.0 chargePass=true usePass=true state=disabled | t=564 | charge=0 | serverUsing=true | mode=SPAM | delay=0t | next=564
+[20:19:36] [Render thread/INFO] (tridentassist-selftest) [selftest] RESULT spam=PASS
+[20:19:38] [Render thread/INFO] (tridentassist-selftest) [selftest] SETUP durability: building closed water shaft and giving trident
+[20:19:38] [Server thread/INFO] (tridentassist-selftest) [selftest] setup task applied: pos=(0.5, 101.0, 0.5) remainingDurability=26 water=true
+[20:19:39] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[20:19:39] [Render thread/INFO] (tridentassist-selftest) [selftest] durability START at harness tick 634: mode=PERFECT delay=0t protection=true minDurability=25 durability=26 inWaterOrRain=true
+[20:19:39] [Render thread/INFO] (trident-cooldown-assist) [debug] use #10 sent at tick 635 (main hand)
+[20:19:39] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[20:19:39] [Render thread/INFO] (tridentassist-selftest) [selftest] durability USE #10 observed at harness tick 635: scenarioUses=1 state=use sent (main hand) | t=635 | charge=0 | serverUsing=false | mode=PERFECT | delay=0t | next=564
+[20:19:40] [Render thread/INFO] (tridentassist-selftest) [selftest] durability: setting remaining durability to 25 during an active automatic charge (charge=5 ticks, useAttempts=10, releases=9)
+[20:19:40] [Server thread/INFO] (tridentassist-selftest) [selftest] server set trident remainingDurability=25 damage=225
+[20:19:40] [Render thread/WARN] (trident-cooldown-assist) Breaking-Schutz: Sog-Dreizack hat nur noch 25 Haltbarkeit; Assistent deaktiviert.
+[20:19:40] [Render thread/INFO] (trident-cooldown-assist) Trident Assist deaktiviert: laufende automatische Nutzung beendet.
+[20:19:40] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[20:19:40] [Render thread/INFO] (trident-cooldown-assist) [debug] breaking protection (25 durability)
+[20:19:40] [Render thread/INFO] (tridentassist-selftest) [selftest] durability: assist auto-disabled 1 ticks after setting 25 durability; state=breaking protection (25 durability) | t=641 | charge=0 | serverUsing=true | mode=PERFECT | delay=0t | next=564
+[20:19:40] [Render thread/INFO] (tridentassist-selftest) [selftest] durability: after disable useAttempts=10 (before=10), releases=9 (before=9), enabled=false, durability=25
+[20:19:40] [Render thread/INFO] (tridentassist-selftest) [selftest] durability: toggle at 25 refused=true enabled=false state=breaking protection (25 durability) | t=642 | charge=0 | serverUsing=false | mode=PERFECT | delay=0t | next=564
+[20:19:40] [Render thread/INFO] (tridentassist-selftest) [selftest] durability: repairing trident to 26 remaining durability
+[20:19:40] [Server thread/INFO] (tridentassist-selftest) [selftest] server set trident remainingDurability=26 damage=224
+[20:19:41] [Render thread/INFO] (trident-cooldown-assist) [debug] enabled
+[20:19:41] [Render thread/INFO] (tridentassist-selftest) [selftest] durability: toggle at 26 enabled=true state=enabled | t=661 | charge=0 | serverUsing=false | mode=PERFECT | delay=0t | next=661
+[20:19:41] [Render thread/INFO] (trident-cooldown-assist) [debug] use #11 sent at tick 662 (main hand)
+[20:19:41] [Render thread/INFO] (trident-cooldown-assist) [debug] use sent (main hand)
+[20:19:41] [Render thread/INFO] (trident-cooldown-assist) [debug] disabled
+[20:19:41] [Render thread/INFO] (tridentassist-selftest) [selftest] durability END verdict=DURABILITY_PASS releases=0 uses=1 disabledAt=641 toggleAt25Refused=true toggleAt26Enabled=true releaseBeforeDisable=9 state=disabled | t=671 | charge=0 | serverUsing=true | mode=PERFECT | delay=0t | next=661
+[20:19:41] [Render thread/INFO] (tridentassist-selftest) [selftest] RESULT durability=PASS
+[20:19:43] [Render thread/INFO] (tridentassist-selftest) [selftest] SELFTEST COMPLETE at harness tick 711; useAttempts=11 releases=9
